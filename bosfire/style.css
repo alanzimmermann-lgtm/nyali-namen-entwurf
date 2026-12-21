@@ -28,6 +28,11 @@ h2{font-size:clamp(42px,5.6vw,88px);line-height:1;letter-spacing:-.015em;color:v
 .shore .say{grid-column:3/14;grid-row:2;padding:clamp(36px,4.4vw,68px) clamp(20px,3vw,48px) 0 0}
 .shore h2{font-size:clamp(40px,4.8vw,74px)}.say p{margin-top:22px;max-width:33em}
 
+.weave{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;background:var(--sand)}
+.weave img{height:clamp(480px,54vw,880px);object-position:40% 50%}
+.weave>div{padding:56px clamp(24px,5vw,90px) 56px clamp(24px,4.4vw,72px)}
+.weave h2{font-size:clamp(36px,4vw,62px)}.weave p{margin-top:20px}.weave dl{margin-top:26px}
+.weave dl div{padding-block:14px;border-top:1px solid var(--rule)}.weave dt{font:500 26px/1.2 var(--serif);color:var(--clay)}
 .adana{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;background:var(--sand)}
 .adana img{height:clamp(420px,50vw,800px)}
 .adana>div{padding:48px clamp(24px,5vw,90px) 48px clamp(24px,4.4vw,72px)}
@@ -65,6 +70,7 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
 
 @media(max-width:960px){
  .shore .a{grid-column:1/23}.shore .b{margin-top:-9vw}.shore .say{grid-column:2/14}
+ .weave{grid-template-columns:1fr 1fr}.weave img{height:100%;min-height:64vw}.weave>div{padding:36px 28px}
  .adana{grid-template-columns:1.25fr 1fr}.adana img{height:64vw}.adana>div{padding:32px 28px}
  .rail{grid-template-columns:1fr 1fr;row-gap:36px;padding-inline:24px}.rail img{aspect-ratio:1/1.05}
  .heat li{grid-template-columns:130px 1fr 1.5fr;gap:8px 24px}
@@ -77,8 +83,9 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .hero::after{background:linear-gradient(rgba(96,38,14,.66),rgba(96,38,14,.38) 38%,transparent 56%)}
 }
 @media(max-width:700px){
- .adana,.name,.book .wrap,.ideas .wrap{grid-template-columns:1fr}
+ .adana,.weave,.name,.book .wrap,.ideas .wrap{grid-template-columns:1fr}
  .shore{display:block;padding-bottom:64px}.shore .a{height:88vw}.shore .b{margin:-15vw 0 0 34%;border-width:10px 0 0 10px;position:relative}.shore .say{padding:32px 20px 0}
+ .weave img{height:84vw;min-height:0}.weave>div{padding:36px 20px 48px}
  .adana img{height:84vw}.adana>div{padding:32px 20px 40px}
  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 64px;gap:14px;scroll-padding:20px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail figure{flex:0 0 min(74vw,330px);scroll-snap-align:start}.rail img{aspect-ratio:4/5}
  .heat h2{margin-bottom:36px}
@@ -90,7 +97,7 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .draft{right:72px}
 }
 @media(min-width:2000px){
- .hero h1{font-size:min(14.4vw,390px)}.hero p{font-size:28px}h2{font-size:112px}.lead p{font-size:104px}.shore h2,.adana h2{font-size:92px}.name h2{font-size:92px}
+ .hero h1{font-size:min(14.4vw,390px)}.hero p{font-size:28px}h2{font-size:112px}.lead p{font-size:104px}.shore h2,.adana h2,.weave h2{font-size:92px}.weave dt{font-size:36px}.weave img{height:1160px}.name h2{font-size:92px}
  .shore .a{height:1240px}.adana img{height:1080px}.rail h3{font-size:44px}.rail p{font-size:20px}.heat span{font-size:88px}.heat h3{font-size:52px}.ideas h3{font-size:46px}.name b{font-size:36px}.name img{height:1100px}
  .name .txt{padding-left:calc((100vw - 1640px)/2)}
 }
