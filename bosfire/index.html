@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Bosfire, a Turkish fire kitchen by the ocean in Nyali, Mombasa. Website draft.">
+<title>Bosfire restaurant draft</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="draft">Website draft for a new restaurant in Nyali. Name, dishes and ideas are proposals. <a href="../">See all three names</a></p>
+<section class="hero" id="top">
+  <canvas id="fire" aria-hidden="true"></canvas>
+  <header>
+    <a class="mark" href="#top"><img src="logo.svg" alt="" width="44" height="44"><span>Bosfire</span></a>
+    <nav aria-label="Main"><a href="#heat">Menu by heat</a><a href="#name">The name</a><a href="#ideas">Ideas</a><a class="btn" href="#book">Book a table</a></nav>
+  </header>
+  <i class="rim" aria-hidden="true"></i>
+  <h1 data-t="Bosfire">Bosfire</h1>
+  <div class="under">
+    <p>Turkish fire kitchen by the ocean in Nyali. Charcoal, clay oven and the day’s catch.</p>
+    <div class="stoke"><label for="stoke">Stoke the fire</label><input type="range" id="stoke" min="0" max="100" value="58"></div>
+  </div>
+</section>
+
+<main>
+<section class="lead"><img src="img/adana.webp" width="1536" height="1024" alt="Adana kebab on wide steel skewers over glowing charcoal under a copper hood, with green peppers and tomatoes">
+  <div><h2>Adana, on flat steel, over real charcoal</h2><p>Lamb chopped by hand with red pepper and tail fat, pressed onto wide skewers and turned until the edges crisp. Everything else on the menu follows the same rule: find the right heat, then wait.</p></div>
+</section>
+
+<section class="heat" id="heat" aria-labelledby="hh"><h2 id="hh">The menu, from hottest to coldest</h2><div id="bands"></div>
+<p class="note">Sample menu for the draft, with approximate cooking temperatures. Dishes, prices and allergens come from the kitchen. The pictures are generated ideas, not photos of the restaurant.</p></section>
+
+<section class="name" id="name">
+  <h2>Bosphorus and fire</h2>
+  <div class="eq" aria-hidden="true"><b>Bos</b><b>fire</b></div>
+  <div class="cols"><p>The first half is the <strong>Bosphorus</strong>, the strait that runs through the middle of Istanbul and brings the fish to its grills.</p><p>The second half is the <strong>fire</strong> under every Turkish and Kurdish kitchen, from the charcoal grill to the tandır, the clay oven sunk into the floor.</p><p>Together they make one short, strong word. It is easy to say in English, Swahili and Turkish, and easy to read from a moving tuk-tuk.</p></div>
+</section>
+
+<section class="night"><img src="img/night.webp" width="1536" height="1024" loading="lazy" alt="Idea for the room at night: an open charcoal grill under a hammered brass hood, dark teak stools around it, palms and ocean behind">
+  <div><h2>Everyone sits around the fire</h2><p>In Turkey this is called an ocakbaşı: a grill in the centre, a counter around it and the grill master within talking distance. Dark teak, one large hood in hammered brass, a plain brass lattice towards the sea. The fire does the rest of the lighting.</p></div>
+</section>
+
+<section class="ideas" id="ideas"><h2>What this name can do</h2>
+  <div class="list">
+    <article><h3>First flame</h3><p>At dusk one guest is handed the long match and lights the grill for the night. The whole room counts down.</p></article>
+    <article><h3>Name your heat</h3><p>Chilli has three marks on the menu: ember, flame and blaze. Blaze comes with a glass of ayran, no questions asked.</p></article>
+    <article><h3>Bread bell</h3><p>When a batch leaves the tandır, a brass bell rings. Whoever raises a hand first gets it with butter.</p></article>
+    <article><h3>Counter for two</h3><p>Eight courses straight from the grill master’s tongs, for the two best seats in the house.</p></article>
+  </div>
+</section>
+
+<section class="world" aria-labelledby="wh"><h2 id="wh">The name out in the world</h2>
+  <div class="mock"><figure><svg id="sign" viewBox="0 0 400 400"></svg><figcaption>Neon on teak slats</figcaption></figure><figure><svg id="card" viewBox="0 0 400 400"></svg><figcaption>Menu cover</figcaption></figure><figure><svg id="box" viewBox="0 0 400 400"></svg><figcaption>Matchbox</figcaption></figure></div>
+</section>
+
+<section class="book" id="book">
+  <div><h2>Take a seat by the fire</h2><p>Nyali, Mombasa. The address, phone number and opening hours will go here once they are fixed.</p></div>
+  <form id="form">
+    <label for="n">Name<input id="n" name="name" autocomplete="name" required></label>
+    <label for="d">Day<input id="d" name="day" type="date" required></label>
+    <label for="g">Guests<select id="g" name="guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+    <button class="btn">Book a table</button><p id="sent" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><p><span>Bosfire, Nyali, Mombasa</span><span>Design concept by ELB-Fusion</span></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

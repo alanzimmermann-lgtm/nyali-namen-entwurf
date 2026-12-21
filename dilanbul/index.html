@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Dilanbul, a Turkish and Kurdish kitchen in Nyali, Mombasa. Website draft.">
+<title>Dilanbul restaurant draft</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/rakkas-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="draft">Website draft for a new restaurant in Nyali. Name, dishes and ideas are proposals. <a href="../">See all three names</a></p>
+
+<section class="hero" id="top">
+  <header>
+    <a class="mark" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#m"/></svg><span>Dilanbul</span></a>
+    <nav aria-label="Main"><a href="#name">The name</a><a href="#find">Find your dish</a><a href="#menu">Menu</a><a href="#ideas">Ideas</a><a class="btn" href="#book">Book a table</a></nav>
+  </header>
+  <div class="title">
+    <h1>Dilanbul</h1>
+    <p>Find your joy. A Turkish and Kurdish kitchen in Nyali, with a stone oven at its heart and room to dance.</p>
+  </div>
+  <svg id="line" class="line" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A line of dancers holding hands. Their wide skirts are the domes of Istanbul, with minarets behind them and the Bosphorus in front."></svg>
+</section>
+
+<main>
+<section class="name" id="name">
+  <h2>One word, two homes</h2>
+  <div class="words" aria-hidden="true"><b class="w1">Dilan</b><b class="w2">İstanbul</b><b class="w3">Dilanbul</b></div>
+  <div class="cols">
+    <p><strong>Dîlan</strong> is Kurdish for the celebration where everyone joins hands and dances. It is also a name many families give their daughters.</p>
+    <p><strong>İstanbul</strong> is the city on two continents, where the kitchens of the whole country meet on one street.</p>
+    <p><strong>Bul</strong> is Turkish for “find”. So the name carries an invitation: come and find your joy.</p>
+  </div>
+</section>
+
+<section class="room" id="room">
+  <img src="img/room.webp" width="1536" height="1024" alt="Idea for the dining room: a teak table for twenty with a red and saffron kilim runner, brass lamps, white arches and the ocean behind." loading="lazy">
+  <div><h2>One long table by the ocean</h2><p>Teak, brushed gold and white plaster keep the room calm. The colour comes from the kilim, the food and the people. The arches look out to the beach, and the clay oven stands where everyone can watch the bread.</p></div>
+</section>
+
+<section class="find" id="find">
+  <div class="ask">
+    <h2>Bul! Find your dish</h2>
+    <fieldset><legend>What are you in the mood for?</legend><div class="chips" id="mood"></div></fieldset>
+    <fieldset><legend>Who is at the table?</legend><div class="chips" id="who"></div></fieldset>
+  </div>
+  <div class="answer">
+    <svg id="plate" viewBox="-160 -160 320 320" aria-hidden="true"></svg>
+    <div aria-live="polite"><h3 id="dish"></h3><p id="dishText"></p><p id="dishWho"></p></div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <h2>From the long table</h2>
+  <div class="groups" id="groups"></div>
+  <div class="photos">
+    <figure><img src="img/meze.webp" width="1024" height="1280" loading="lazy" alt="Many small bowls of meze around a basket of flatbread, with two hands reaching in"><figcaption>Meze, meant for many hands</figcaption></figure>
+    <figure><img src="img/bread.webp" width="1024" height="1280" loading="lazy" alt="A baker lifts a blistered flatbread out of a glowing clay oven"><figcaption>Bread straight from the tandır</figcaption></figure>
+    <figure><img src="img/pide.webp" width="1024" height="1280" loading="lazy" alt="Three boat-shaped pide with egg and cheese, minced lamb, and spinach on a long board"><figcaption>Pide with egg, lamb or spinach</figcaption></figure>
+  </div>
+  <p class="note">Sample menu for the draft. Dishes, prices and allergens come from the kitchen. The pictures are generated ideas, not photos of the restaurant.</p>
+</section>
+
+<section class="ideas" id="ideas">
+  <div class="head"><h2>What this name can do</h2><p>Dilanbul is the festive one. Everything in the room should make strangers join in.</p></div>
+  <div class="list">
+    <article><h3>The dance hour</h3><p>Once a week the music comes up, the staff take the first hands and the line goes round the tables. Steps are simple enough to learn between two courses.</p></article>
+    <article><h3>Steps in the floor</h3><p>Coloured tiles mark the footwork of the line dance from the door to the oven. Children will find it first.</p></article>
+    <article><h3>The word under the glass</h3><p>Every tea saucer hides one Turkish or Kurdish word. Find “dîlan” and the next baklava is on the house.</p></article>
+    <article><h3>One long table</h3><p>A single table for twenty runs through the middle of the room. Book the whole of it, or just two seats among new friends.</p></article>
+  </div>
+</section>
+
+<section class="world" aria-labelledby="wh">
+  <h2 id="wh">The name out in the world</h2>
+  <div class="mock">
+    <figure><svg viewBox="0 0 400 400" id="sign"></svg><figcaption>Sign above the door</figcaption></figure>
+    <figure><svg viewBox="0 0 400 400" id="card"></svg><figcaption>Menu cover</figcaption></figure>
+    <figure><svg viewBox="0 0 400 400" id="saucer"></svg><figcaption>Tea glass and saucer</figcaption></figure>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div><h2>Save us a place in the line</h2><p>Nyali, Mombasa. The address, phone number and opening hours will go here once they are fixed.</p></div>
+  <form id="form">
+    <label for="n">Name<input id="n" name="name" autocomplete="name" required></label>
+    <label for="d">Day<input id="d" name="day" type="date" required></label>
+    <label for="g">Guests<select id="g" name="guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+    <button class="btn">Book a table</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><svg id="foot" viewBox="0 0 1600 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg><p><span>Dilanbul, Nyali, Mombasa</span><span>Design concept by ELB-Fusion</span></p></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="m" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#ffb51f"/><path d="M10 54C8 40 20 32 28 25h8c8 7 20 15 18 29z" fill="#0a8583"/><path d="M12 46h40M15 40h34" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M28 26l-1-9h10l-1 9z" fill="#3b0b2e"/><path d="M27 18Q17 22 12 11M37 18q10 4 15-7" stroke="#3b0b2e" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="32" cy="11" r="5" fill="#3b0b2e"/></symbol></defs></svg>
+<script src="app.js"></script>
+</body>
+</html>

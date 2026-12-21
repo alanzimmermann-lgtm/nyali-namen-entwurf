@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Three names for Nyali</title>
+<style>
+@font-face{font-family:Rakkas;src:url(fonts/rakkas-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Viaoda;src:url(fonts/viaoda-libre-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:LG;src:url(fonts/league-gothic-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2);font-weight:300 900;font-display:swap}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{font:18px/1.5 Figtree,system-ui,sans-serif;background:#fff;color:#1b1420}
+header{padding:clamp(28px,4vw,56px) max(5vw,18px);display:grid;grid-template-columns:1.2fr 1fr;gap:16px 60px;align-items:end}
+h1{font-size:clamp(36px,4.6vw,68px);line-height:1.02;font-weight:700;letter-spacing:-.02em}
+a{display:grid;grid-template-columns:1.55fr 1fr;color:#fff;text-decoration:none;background:var(--b);align-items:center;overflow:hidden}
+a img{display:block;width:100%;height:clamp(300px,42vw,620px);object-fit:cover;object-position:50% 100%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+a:hover img{transform:scale(1.025)}
+a:nth-of-type(even){grid-template-columns:1fr 1.55fr}a:nth-of-type(even) img{order:2}
+a div{padding:32px clamp(20px,4vw,64px);position:relative;z-index:1;background:var(--b);align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+h2{font:400 clamp(56px,6.4vw,104px)/.95 var(--f),serif;white-space:nowrap}
+p{max-width:34em;text-wrap:pretty}a p{margin-top:14px}
+span{margin-top:24px;align-self:start;background:#fff;color:#1b1420;font-weight:600;padding:12px 22px}
+a:focus-visible{outline:4px solid #1b1420;outline-offset:-8px}
+footer{padding:24px max(5vw,18px);font-size:15px}
+@media(max-width:760px){header,a,a:nth-of-type(even){grid-template-columns:1fr}a:nth-of-type(even) img{order:0}a img{height:62vw}}
+@media(prefers-reduced-motion:reduce){a img{transition:none}}
+</style>
+</head>
+<body>
+<header><h1>One restaurant in Nyali, three possible names</h1><p>The kitchen stays the same: Turkish and Kurdish, with charcoal, a clay oven and the catch of the day. Each name leads to a different place. Open all three and see which one feels right.</p></header>
+<main>
+<a href="dilanbul/" style="--b:#c9153f;--f:Rakkas"><img src="img/dilanbul.webp" width="1440" height="900" alt="Dilanbul website with a line of dancers whose skirts are domes"><div><h2>Dilanbul</h2><p>The festive one. Dîlan, the Kurdish dance of joy, meets İstanbul. For long tables, music and big families.</p><span>Open Dilanbul</span></div></a>
+<a href="dilan-wave/" style="--b:#0b5f69;--f:Viaoda"><img src="img/dilan-wave.webp" width="1440" height="900" alt="Dilan Wave website with a ferry on a sea of marbled paper"><div><h2>Dilan Wave</h2><p>The one by the sea. Teak, brass and Turkish marbling. For seafood, sunsets and hotel guests from the beach.</p><span>Open Dilan Wave</span></div></a>
+<a href="bosfire/" style="--b:#0d2146;--f:LG"><img src="img/bosfire.webp" width="1440" height="900" alt="Bosfire website with flames reflected in dark water"><div><h2>Bosfire</h2><p>The bold one. Bosphorus and fire in one short word. For the open grill, late evenings and a younger crowd.</p><span>Open Bosfire</span></div></a>
+</main>
+<footer>Design concept by ELB-Fusion. Pictures of rooms and dishes are generated ideas.</footer>
+</body>
+</html>
