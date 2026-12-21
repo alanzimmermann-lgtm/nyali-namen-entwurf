@@ -15,26 +15,27 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 .acts{display:flex;flex-wrap:wrap;gap:14px}
 
 .split{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;background:#fff}
-.split img{height:clamp(420px,56vw,820px)}
-.split .txt{padding:clamp(48px,6vw,110px) clamp(24px,6vw,110px);max-width:760px}
+.split img{height:clamp(420px,48vw,740px)}
+.split .txt{padding:clamp(40px,4vw,72px) clamp(24px,6vw,110px);max-width:760px}
 .split .txt>p{margin:26px 0 34px}
+.split#name img{height:100%}
 .split.flip{grid-template-columns:1fr 1fr}.split.flip img{order:2}.split.flip .txt{justify-self:end}
 .word{margin-top:34px}
 .word div{padding:20px 0;border-top:1px solid #e6d8c0;display:grid;grid-template-columns:7.6em 1fr;gap:20px}
 .word dt{font:italic 400 27px/1.25 var(--serif);color:var(--gold-ink)}
 
-.explore{background:var(--cream);padding-block:clamp(72px,8vw,120px);text-align:center}
-.explore p{max-width:34em;margin:20px auto 52px}
+.explore{background:var(--cream);padding-block:var(--gap);text-align:center}
+.explore p{max-width:34em;margin:16px auto 36px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .cards a{position:relative;aspect-ratio:4/5.4;overflow:hidden;color:#fff;text-decoration:none}
 .cards img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}.cards a:hover img{transform:scale(1.045)}
 .cards a::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(30,5,10,.88))}
 .cards h3{position:absolute;z-index:1;inset:auto 0 0;padding:0 20px 30px;font-size:clamp(25px,2.4vw,34px);line-height:1.15}
 
-.menu{padding-block:clamp(72px,8vw,128px)}
+.menu{padding-block:var(--gap)}
 .menu .grid{display:grid;grid-template-columns:1fr 1.9fr;gap:clamp(36px,6vw,96px);align-items:start}
 .side{position:sticky;top:110px}.side img{aspect-ratio:4/4.6;height:auto;margin:32px 0 18px}
-.lists{display:grid;grid-template-columns:1fr 1fr;gap:56px 48px}
+.lists{display:grid;grid-template-columns:1fr 1fr;gap:40px 48px}
 .lists h3{font-size:27px;line-height:1.2;color:var(--gold-ink);padding-bottom:12px;border-bottom:1px solid var(--accent)}
 .lists dl div{padding:15px 0;border-bottom:1px solid #ece3d4}
 .lists dt{font-weight:600}.lists dd{font-size:15.5px;line-height:1.55;color:#665055}
@@ -44,13 +45,13 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 .room .card{background:var(--wine);color:#f7e9dc;width:min(560px,100% - 40px);padding:clamp(32px,4vw,60px);margin:-170px 0 0 auto;margin-right:clamp(20px,6vw,100px);position:relative}
 .room h2{color:#fff;font-size:clamp(32px,3.2vw,46px);margin-bottom:18px}
 
-.room+.split{background:var(--cream);padding-top:clamp(56px,7vw,110px)}
-.ideas{padding-block:clamp(72px,8vw,120px);background:#fff}
-.ideas .list{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-top:1px solid var(--accent)}
+.room+.split{background:var(--cream);padding-top:var(--gap)}
+.ideas{padding-block:var(--gap);background:#fff}
+.ideas .list{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;border-top:1px solid var(--accent)}
 .ideas article{padding:32px 36px 0 0}.ideas article+article{padding-left:36px;border-left:1px solid #ece3d4}
 .ideas h3{font:italic 400 28px/1.2 var(--serif);color:var(--wine);margin-bottom:12px}
 
-.book{background:linear-gradient(90deg,var(--wine) 34%,rgba(85,19,34,.9) 60%,rgba(61,11,22,.78)),url(img/grill.webp) 100% 45%/60% auto no-repeat var(--wine);color:#f9ece0;color-scheme:dark;padding-block:clamp(80px,9vw,140px)}
+.book{background:linear-gradient(90deg,var(--wine) 34%,rgba(85,19,34,.9) 60%,rgba(61,11,22,.78)),url(img/grill.webp) 100% 45%/60% auto no-repeat var(--wine);color:#f9ece0;color-scheme:dark;padding-block:var(--gap)}
 .book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(48px,7vw,120px);align-items:center}
 .book h2{color:#fff}.book p{margin-top:20px;max-width:30em}
 footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}footer .cols>p{margin:0}
@@ -60,10 +61,10 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
  .split{grid-template-columns:1fr 1.15fr}.split img{height:100%;min-height:520px}
  .split .txt{padding:52px 32px}
  /* The brass name on the wall needs the full width, so this photo goes on top. */
- .split#name{grid-template-columns:1fr}.split#name img{height:58vw;min-height:0;object-position:50% 40%}.split#name .txt{max-width:none;padding-block:48px 64px}
+ .split#name{grid-template-columns:1fr}.split#name img{height:58vw;min-height:0;object-position:50% 40%}.split#name .txt{max-width:none;padding-block:40px 48px}
  .word{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.word div{display:block}
  .cards{gap:12px}.cards h3{padding:0 12px 22px}
- .menu .grid{grid-template-columns:1fr 1.5fr;gap:40px}.lists{grid-template-columns:1fr;gap:44px}
+ .menu .grid{grid-template-columns:1fr 1.5fr;gap:40px}.lists{grid-template-columns:1fr;gap:36px}
  .ideas article{padding:26px 20px 0 0}.ideas article+article{padding-left:20px}
  .book{background-size:auto 100%}
 }
@@ -76,7 +77,7 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
 @media(max-width:700px){
  .hero .btn{flex:1 1 auto}
  .split,.split.flip,.menu .grid,.book .wrap{grid-template-columns:1fr}.split.flip img{order:0}.split.flip .txt{justify-self:start}
- .split img{height:84vw;min-height:0}.split .txt,.split#name .txt{padding:44px 20px 60px}.word{display:block}.room+.split{padding-top:56px}
+ .split img{height:84vw;min-height:0}.split .txt,.split#name .txt{padding:36px 20px 48px}.word{display:block}.room+.split{padding-top:var(--gap)}
  .explore p{margin-bottom:36px}
  .cards{grid-template-columns:1fr}.cards a{aspect-ratio:1/1.02}.cards h3{font-size:30px;padding-bottom:26px}
  .side{position:static}.side img{aspect-ratio:4/3;margin-top:24px}
@@ -88,6 +89,6 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
 }
 @media(min-width:2000px){
  .hero h1{font-size:min(11.4vw,300px)}.hero p{font-size:25px}h2{font-size:76px}.room h2{font-size:60px}
- .split img{height:1080px}.split .txt{max-width:960px}.word dt,.lists h3{font-size:34px}.lists dd{font-size:18.5px}.ideas h3{font-size:36px}.cards h3{font-size:44px}
+ .split img{height:980px}.split .txt{max-width:960px}.word dt,.lists h3{font-size:34px}.lists dd{font-size:18.5px}.ideas h3{font-size:36px}.cards h3{font-size:44px}
  .room img{height:1200px}.room .card{width:720px}
 }

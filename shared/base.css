@@ -1,5 +1,7 @@
 /* Shared by all three drafts: reset, header, mobile menu, buttons, booking form, footer.
    Each site sets its own colours, type and layout in its own style.css. */
+/* --gap is the space above and below every section, the same on all three sites. */
+:root{--gap:clamp(48px,5vw,80px)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:71px;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
@@ -34,13 +36,13 @@ input,select{display:block;width:100%;height:46px;border:0;border-bottom:1px sol
 select option{color:#111}
 input[type=date]{-webkit-appearance:none;appearance:none;text-align:left}input::-webkit-date-and-time-value{text-align:left}
 form .full,form .btn,form output{grid-column:1/-1}form .btn{justify-self:start}
-output{font-size:15px;min-height:1.7em}
+output{font-size:15px}output:empty{margin-top:-26px}
 
 .note{font-size:14px;opacity:.78}
-footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-block:72px 56px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-block:52px 36px}
 footer .mark{text-align:left}footer .mark small{text-indent:0}
 footer ul{list-style:none}footer li a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}footer li a:hover{color:var(--accent)}
-footer .legal{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);padding-block:22px 76px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;font-size:14px}
+footer .legal{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);padding-block:20px 72px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;font-size:14px}
 .draft{position:fixed;left:16px;bottom:16px;z-index:30;background:rgba(12,10,9,.86);color:#fff;font-size:13px;line-height:1.3;padding:14px 16px;text-decoration:none}
 .draft b{font-weight:600}.draft:hover{background:#000}
 
@@ -61,7 +63,7 @@ footer .legal{border-top:1px solid color-mix(in srgb,currentColor 22%,transparen
 @media(max-width:700px){
  body{font-size:16px}
  .wrap{width:calc(100% - 40px)}
- footer .cols{grid-template-columns:1fr 1fr;gap:32px 24px;padding-block:56px 40px}footer .cols>:first-child{grid-column:1/-1}
+ footer .cols{grid-template-columns:1fr 1fr;gap:32px 24px;padding-block:44px 32px}footer .cols>:first-child{grid-column:1/-1}
 }
 @media(max-width:460px){form{grid-template-columns:1fr}form .btn{width:100%}}
 @media(max-height:560px){
