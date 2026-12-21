@@ -2,9 +2,10 @@
 
 Drei Test-Webseiten für ein türkisch-kurdisches Restaurant in Nyali, Mombasa.
 
-- `dilanbul/`: Tanz und Istanbul
-- `dilan-wave/`: Meer und Ebru-Marmorierung
-- `bosfire/`: Bosporus und Feuer
+- `dilanbul/`: warm und gesellig, Granatapfelrot und Gold
+- `dilan-wave/`: hell und am Meer, Petrol und Sand
+- `bosfire/`: dunkel, Holzkohle und Kupfer
+- `shared/`: gemeinsame Schriften, Kopfzeile, Formular und Fußzeile
 - `index.html`: Übersicht mit allen drei Entwürfen
 
 Reines HTML, CSS und JavaScript ohne Build-Schritt. Lokal ansehen: `python3 -m http.server`, dann `http://localhost:8000` öffnen.

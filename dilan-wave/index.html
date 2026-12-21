@@ -4,81 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b3a44">
 <meta name="description" content="Dilan Wave, a Bosphorus kitchen on the beach in Nyali, Mombasa. Website draft.">
-<title>Dilan Wave restaurant draft</title>
-<link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preload" href="../fonts/viaoda-libre-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<title>Dilan Wave, restaurant in Nyali (draft)</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="img/hero.webp" as="image">
+<link rel="stylesheet" href="../shared/fonts.css">
+<link rel="stylesheet" href="../shared/base.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="draft">Website draft for a new restaurant in Nyali. Name, dishes and ideas are proposals. <a href="../index.html">See all three names</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="bar">
+  <a class="mark" href="#top">Dilan Wave<small>Nyali Beach</small></a>
+  <button class="toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <nav aria-label="Main"><a href="#name">The name</a><a href="#day">One day</a><a href="#menu">Menu</a><a href="#place">The place</a><a href="#ideas">Rituals</a><a class="btn line" href="#book">Book a table</a></nav>
+</div></header>
+<main id="main">
 <section class="hero" id="top">
-  <header>
-    <a class="mark" href="#top"><img src="logo.svg" alt="" width="44" height="44"><span>Dilan Wave</span></a>
-    <nav aria-label="Main"><a href="#name">The name</a><a href="#route">The route</a><a href="#menu">Menu</a><a href="#ideas">Ideas</a><a class="btn" href="#book">Book a table</a></nav>
-  </header>
-  <svg class="boat" id="boat" viewBox="0 0 260 130" aria-hidden="true"><path d="M8 84h244l-22 46H34z" fill="#8c5530"/><path d="M8 84h244l-5 11H13z" fill="#e0b458"/><path d="M44 54h172v30H44z" fill="#fff"/><path d="M62 28h126v26H62z" fill="#fff"/><path d="M56 24h140v6H56zM38 50h186v6H38z" fill="#8c5530"/><path d="M116 0h22v26h-22z" fill="#e8644a"/><path d="M116 6h22v6h-22z" fill="#fff"/><path d="M54 62h14v12H54zM76 62h14v12H76zM98 62h14v12H98zM120 62h14v12h-14zM142 62h14v12h-14zM164 62h14v12h-14zM186 62h14v12h-14zM72 35h12v10H72zM92 35h12v10H92zM112 35h12v10h-12zM132 35h12v10h-12zM152 35h12v10h-12z" fill="#0b5f69"/></svg>
-  <canvas id="sea" aria-hidden="true"></canvas>
-  <div class="title"><h1>Dilan Wave</h1><p>A Bosphorus kitchen on the beach in Nyali. Fresh catch, charcoal and bread from the clay oven.</p></div>
-  <form class="time" onsubmit="return false">
-    <label for="hour">When are you coming? <output id="clock" for="hour">18:00</output></label>
-    <input id="hour" type="range" min="11" max="23" step="0.5" value="18">
-    <div aria-live="polite"><h2 id="when"></h2><p id="serve"></p></div>
-  </form>
+  <img src="img/hero.webp" width="1536" height="864" fetchpriority="high" alt="Teak deck with laid tables above a white beach at sunset, a dhow sailing on the horizon">
+  <h1>Dilan Wave</h1>
+  <p>A Bosphorus kitchen on the beach in Nyali</p>
 </section>
 
-<main>
-<section class="name" id="name">
-  <div><h2>Joy comes in waves</h2>
-    <p><strong>Dîlan</strong> is Kurdish for a celebration, the kind where people join hands and dance in a long line. Seen from above, that line moves like a wave.</p>
-    <p><strong>Wave</strong> is the word every guest in Nyali already knows. It is the ocean in front of the door, and the hand that greets you.</p>
-    <p>The pattern is <strong>ebru</strong>, the Turkish art of painting on water. Colour is dropped onto a tray, drawn with a comb, and lifted off on paper. Move your finger over the sea above to try it.</p></div>
-  <img src="img/bar.webp" width="1024" height="1280" loading="lazy" alt="Idea for the bar: a curved teak counter with sea-green tiles, a brass edge and round brass lamps, open to the beach">
+<section class="name wrap" id="name">
+  <figure class="big"><img src="img/sign.webp" width="1536" height="1024" loading="lazy" alt="Brass letters spelling Dilan Wave on a white wall with palm shadows, the ocean to the right"></figure>
+  <div class="say">
+    <h2>Joy comes in waves</h2>
+    <p>Dîlan is Kurdish for a celebration, the kind where people join hands and dance in a long line. Seen from above, that line moves like a wave.</p>
+    <p>Wave is the word every guest in Nyali already knows. It is the ocean in front of the door, and the hand that greets you.</p>
+  </div>
 </section>
 
-<section class="route" id="route">
-  <h2>From the Bosphorus to Nyali</h2>
-  <p class="lead">Five stops on one table. Order the whole journey, or get off where you like.</p>
-  <div class="scroll" tabindex="0" role="region" aria-label="Five stops, scroll sideways"><div class="stops" id="stops"></div></div>
+<section class="day" id="day">
+  <div class="wrap">
+    <h2>One day by the water</h2>
+    <div class="hours">
+      <article><img src="img/breakfast.webp" width="1024" height="1280" loading="lazy" alt="Turkish breakfast with eggs and sucuk in a copper pan, simit, cheese, olives, mango and tea"><h3>Morning</h3><p>Breakfast for the whole table: eggs in the copper pan, warm simit, cheese, honey and Kenyan mango. The tea keeps coming.</p></article>
+      <article><img src="img/midye.webp" width="1024" height="1280" loading="lazy" alt="Stuffed mussels with lemon on ice in a brass tray"><h3>Noon</h3><p>Midye dolma on ice, the way they are sold along the Istanbul waterfront. One squeeze of lemon, then the next.</p></article>
+      <article><img src="img/beach.webp" width="1024" height="1280" loading="lazy" alt="Table for two on the sand at blue hour with brass lanterns and lobster"><h3>Evening</h3><p>Lanterns in the sand, the catch over charcoal and a table with nothing between you and the ocean.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="plate">
+  <img src="img/seafood.webp" width="1536" height="1024" loading="lazy" alt="Charcoal-grilled red snapper with prawns, stuffed mussels and sumac onions on a turquoise plate, the ocean behind">
+  <h2>The coast of Kenya, the charcoal of Istanbul</h2>
 </section>
 
 <section class="menu" id="menu">
-  <img src="img/seafood.webp" width="1536" height="1024" loading="lazy" alt="Whole grilled red snapper with king prawns and stuffed mussels on a turquoise plate, with the ocean behind">
-  <div class="list" id="list"></div>
-  <p class="note">Sample menu for the draft. Dishes, prices and allergens come from the kitchen. The pictures are generated ideas, not photos of the restaurant.</p>
+  <div class="wrap">
+    <h2>Menu</h2>
+    <div class="lists"><section><h3>From the ocean</h3><dl><div><dt>Whole red snapper</dt><dd>Charcoal, lemon, sumac onions</dd></div><div><dt>King prawns</dt><dd>Garlic butter and Aleppo pepper</dd></div><div><dt>Midye dolma</dt><dd>Stuffed mussels, by the piece or by the dozen</dd></div><div><dt>Octopus</dt><dd>Slow-cooked, then charred</dd></div></dl></section><section><h3>From the charcoal</h3><dl><div><dt>Adana kebab</dt><dd>Hand-minced lamb on flat skewers</dd></div><div><dt>Chicken shish</dt><dd>Yoghurt, tomato and thyme</dd></div><div><dt>Lamb chops</dt><dd>With smoked aubergine</dd></div><div><dt>Grilled halloumi</dt><dd>Watermelon and mint</dd></div></dl></section><section><h3>From the clay oven</h3><dl><div><dt>Tandır bread</dt><dd>Baked on the oven wall, all day</dd></div><div><dt>Pide</dt><dd>Cheese and egg, minced lamb, or prawn</dd></div><div><dt>Lahmacun</dt><dd>Paper-thin, rolled with parsley</dd></div><div><dt>Künefe</dt><dd>Hot cheese pastry with pistachio</dd></div></dl></section></div>
+    <p class="note">Sample menu for the draft. Dishes, prices and allergens come from the kitchen.</p>
+  </div>
 </section>
 
-<section class="room">
-  <img src="img/terrace.webp" width="1536" height="1024" loading="lazy" alt="Idea for the terrace: teak tables and columns, perforated brass lanterns, arches open to palms and the ocean">
-  <div class="sheet"><h2>Teak, brass and open arches</h2><p>The wood is the deck of a Bosphorus ferry, the brass is its fittings. Lanterns carry one simple pattern of punched stars. Everything else is left to the view.</p></div>
+<section class="place" id="place">
+  <figure class="a"><img src="img/terrace.webp" width="1536" height="1024" loading="lazy" alt="Teak tables under white arches with pierced brass lanterns, open to the ocean"></figure>
+  <div class="say"><h2>Teak, brass and open arches</h2><p>The wood is the deck of a Bosphorus ferry, the brass is its fittings. The lanterns carry one simple pattern. Everything else is left to the view.</p></div>
+  <figure class="b"><img src="img/bar.webp" width="1024" height="1280" loading="lazy" alt="Curved bar with sea-green tiles, a teak top and brass globe lamps, open to the beach"></figure>
 </section>
 
 <section class="ideas" id="ideas">
-  <h2>What this name can do</h2>
-  <div class="cards">
-    <article><h3>Paint your own menu</h3><p>A tray of water and colours stands by the door. Children and couples marble a sheet and take it home as a keepsake.</p></article>
+  <div class="wrap">
+    <h2>Small rituals</h2>
     <article><h3>The sunset wave</h3><p>When the sun goes down, everyone gets a glass of tea and the music turns up a little. The same small ritual, every evening.</p></article>
     <article><h3>Catch of the tide</h3><p>A brass board lists what the boats brought in today and how the kitchen will grill it. When it is gone, it is wiped off.</p></article>
     <article><h3>The ferry round</h3><p>As on the Istanbul ferries, a waiter walks past with a swinging tray of tea and warm simit. You just raise a hand.</p></article>
   </div>
-  <img src="img/midye.webp" width="1024" height="1280" loading="lazy" alt="Stuffed mussels on ice on a round brass tray with lemon">
-</section>
-
-<section class="world" aria-labelledby="wh"><h2 id="wh">The name out in the world</h2>
-  <div class="mock"><figure><svg id="sign" viewBox="0 0 400 400"></svg><figcaption>Teak sign with brass letters</figcaption></figure><figure><svg id="card" viewBox="0 0 400 400"></svg><figcaption>Marbled menu cover</figcaption></figure><figure><svg id="plate" viewBox="0 0 400 400"></svg><figcaption>Plate</figcaption></figure></div>
 </section>
 
 <section class="book" id="book">
-  <div><h2>Come with the next wave</h2><p>Nyali, Mombasa. The address, phone number and opening hours will go here once they are fixed.</p></div>
-  <form id="form">
-    <label for="n">Name<input id="n" name="name" autocomplete="name" required></label>
-    <label for="d">Day<input id="d" name="day" type="date" required></label>
-    <label for="g">Guests<select id="g" name="guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
-    <button class="btn">Book a table</button><p id="sent" role="status"></p>
-  </form>
+  <img src="img/hero.webp" width="1536" height="864" loading="lazy" alt="">
+  <div><h2>Come with the next wave</h2><p>On the deck, under the arches or with your feet in the sand.</p>
+    <form>
+      <label class="full" for="n">Name<input id="n" name="name" autocomplete="name" required></label>
+      <label for="d">Day<input id="d" name="day" type="date" required></label>
+      <label for="g">Guests<select id="g" name="guests"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7 or more</option></select></label>
+      <button class="btn">Request a table</button>
+      <output></output>
+    </form>
+  </div>
 </section>
 </main>
-<footer><p><span>Dilan Wave, Nyali, Mombasa</span><span>Design concept by ELB-Fusion</span></p></footer>
-<script src="app.js"></script>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="mark" href="#top">Dilan Wave<small>Nyali Beach</small></a><p>A Bosphorus kitchen on the beach.</p></div>
+    <ul><li><a href="#name">The name</a></li><li><a href="#day">One day</a></li><li><a href="#menu">Menu</a></li><li><a href="#place">The place</a></li><li><a href="#ideas">Rituals</a></li><li><a href="#book">Book a table</a></li></ul>
+    <p>Nyali, Mombasa, Kenya<br>Address, phone number and opening hours follow once they are fixed.</p>
+  </div>
+  <p class="legal"><span>Design concept by ELB-Fusion</span><span>Pictures are generated ideas, not photos of the restaurant.</span></p>
+</div></footer>
+<a class="draft" href="../index.html"><b>Draft</b> &nbsp;See all three names</a>
+<script src="../shared/base.js"></script>
 </body>
 </html>
