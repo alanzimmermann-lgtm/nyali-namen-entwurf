@@ -1,7 +1,7 @@
 /* Shared by all three drafts: reset, header, mobile menu, buttons, booking form, footer.
    Each site sets its own colours, type and layout in its own style.css. */
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:71px;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
@@ -14,10 +14,10 @@ p{text-wrap:pretty}
 .head{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:background .35s,box-shadow .35s}
 .head .bar{display:flex;align-items:center;gap:32px;height:92px;padding-inline:clamp(20px,4vw,60px);transition:height .35s}
 .head.solid{background:var(--deep)}.head.solid .bar{height:72px}
-.mark{text-decoration:none;font-family:var(--serif);line-height:1;display:inline-block;text-align:center;white-space:nowrap}
+.mark{text-decoration:none;padding-block:2px;font-family:var(--serif);line-height:1;display:inline-block;text-align:center;white-space:nowrap}
 .mark small{display:block;font:500 9px/1 var(--sans);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;margin-top:7px}
 .head nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,38px)}
-.head nav a:not(.btn){font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:10px 0;background:linear-gradient(var(--accent),var(--accent)) 0 calc(100% - 4px)/0 1px no-repeat;transition:background-size .3s}
+.head nav a:not(.btn){font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:12px 0;background:linear-gradient(var(--accent),var(--accent)) 0 calc(100% - 4px)/0 1px no-repeat;transition:background-size .3s}
 .head nav a:not(.btn):hover{background-size:100% 1px}
 .toggle{display:none;background:none;border:0;color:inherit;width:44px;height:44px;margin-right:-10px;cursor:pointer}
 .toggle i{display:block;width:24px;height:1.5px;background:currentColor;margin:7px auto;transition:transform .3s}
@@ -31,26 +31,52 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px}
 label{display:block;font-size:13px;font-weight:500;letter-spacing:.04em}
 input,select{display:block;width:100%;height:46px;border:0;border-bottom:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:400 17px var(--sans)}
 select option{color:#111}
+input[type=date]{-webkit-appearance:none;appearance:none;text-align:left}input::-webkit-date-and-time-value{text-align:left}
 form .full,form .btn,form output{grid-column:1/-1}form .btn{justify-self:start}
 output{font-size:15px;min-height:1.7em}
 
 .note{font-size:14px;opacity:.78}
 footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-block:72px 56px}
 footer .mark{text-align:left}footer .mark small{text-indent:0}
-footer ul{list-style:none}footer li a{text-decoration:none;display:inline-block;padding:4px 0}footer li a:hover{color:var(--accent)}
+footer ul{list-style:none}footer li a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}footer li a:hover{color:var(--accent)}
 footer .legal{border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);padding-block:22px 76px;display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;font-size:14px}
-.draft{position:fixed;left:16px;bottom:16px;z-index:30;background:rgba(12,10,9,.86);color:#fff;font-size:13px;line-height:1.3;padding:11px 16px;text-decoration:none}
+.draft{position:fixed;left:16px;bottom:16px;z-index:30;background:rgba(12,10,9,.86);color:#fff;font-size:13px;line-height:1.3;padding:14px 16px;text-decoration:none}
 .draft b{font-weight:600}.draft:hover{background:#000}
 
+/* Breakpoints used in every file
+   960  navigation folds into the menu button
+   700  phone: columns stack
+   max-height 560  phone held sideways
+   min-width 2000  very large screens */
 @media(max-width:960px){
  .toggle{display:block;margin-left:auto}
  .head .bar{height:76px}
  .head.open{background:var(--deep)}
- .head nav{position:fixed;inset:72px 0 0;background:var(--deep);flex-direction:column;justify-content:center;gap:14px;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+ .head nav{position:fixed;inset:72px 0 0;padding:20px;background:var(--deep);flex-direction:column;justify-content:safe center;gap:10px;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
  .head.open nav{visibility:visible;opacity:1}
  .head nav a:not(.btn){font:400 32px/1.2 var(--serif);letter-spacing:.02em;text-transform:none}
- .head nav .btn{margin-top:18px}
- footer .cols{grid-template-columns:1fr 1fr}footer .cols>:first-child{grid-column:1/-1}
+ .head nav .btn{margin-top:18px;flex:none}
 }
-@media(max-width:560px){body{font-size:16px}form{grid-template-columns:1fr}form .btn{width:100%}.wrap{width:calc(100% - 40px)}}
+@media(max-width:700px){
+ body{font-size:16px}
+ .wrap{width:calc(100% - 40px)}
+ footer .cols{grid-template-columns:1fr 1fr;gap:32px 24px;padding-block:56px 40px}footer .cols>:first-child{grid-column:1/-1}
+}
+@media(max-width:460px){form{grid-template-columns:1fr}form .btn{width:100%}}
+@media(max-height:560px){
+ .head .bar,.head.solid .bar{height:64px}
+ .head nav{inset:64px 0 0;gap:0;padding:8px}
+ .draft{left:auto;right:16px;bottom:12px}
+}
+@media(max-height:560px) and (max-width:960px){
+ .head nav a:not(.btn){font-size:23px;padding-block:8px}.head nav .btn{margin-top:6px;min-height:44px}
+}
+@media(min-width:2000px){
+ body{font-size:21px}
+ .wrap{width:min(1640px,100% - 48px)}
+ .head .bar{height:116px}.head.solid .bar{height:88px}
+ .mark{font-size:40px}.mark small{font-size:11.5px}
+ .head nav a:not(.btn),.btn{font-size:15.5px}.btn{min-height:58px;padding-inline:36px}
+ label,.note,.draft,footer .legal{font-size:16px}input,select{font-size:21px;height:54px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
