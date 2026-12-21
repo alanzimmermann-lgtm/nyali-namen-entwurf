@@ -5,7 +5,7 @@ h2,h3,.word dt{font-variation-settings:"opsz" 22}
 h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:var(--wine)}
 
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;background:#0d0806;color:#fff;overflow:hidden}
-.hero>img{position:absolute;inset:0;object-position:70% 50%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
+.hero img{position:absolute;inset:0;object-position:70% 50%;animation:settle 2.4s cubic-bezier(.2,.7,.2,1) both}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,8,6,.78),rgba(13,8,6,.3) 45%,transparent 65%),linear-gradient(rgba(13,8,6,.6),transparent 26%)}
 @keyframes settle{from{transform:scale(1.06)}}
 .hero .in{position:relative;z-index:1;padding:110px clamp(20px,6vw,100px) 80px}
@@ -15,10 +15,10 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 .acts{display:flex;flex-wrap:wrap;gap:14px}
 
 .split{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;background:#fff}
-.split>img{height:clamp(420px,56vw,820px)}
+.split img{height:clamp(420px,56vw,820px)}
 .split .txt{padding:clamp(48px,6vw,110px) clamp(24px,6vw,110px);max-width:760px}
 .split .txt>p{margin:26px 0 34px}
-.split.flip{grid-template-columns:1fr 1fr}.split.flip>img{order:2}.split.flip .txt{justify-self:end}
+.split.flip{grid-template-columns:1fr 1fr}.split.flip img{order:2}.split.flip .txt{justify-self:end}
 .word{margin-top:34px}
 .word div{padding:20px 0;border-top:1px solid #e6d8c0;display:grid;grid-template-columns:7.6em 1fr;gap:20px}
 .word dt{font:italic 400 27px/1.25 var(--serif);color:var(--gold-ink)}
@@ -40,7 +40,7 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 .lists dt{font-weight:600}.lists dd{font-size:15.5px;line-height:1.55;color:#665055}
 
 .room{position:relative;background:var(--cream)}
-.room>img{height:clamp(460px,60vw,900px)}
+.room img{height:clamp(460px,60vw,900px)}
 .room .card{background:var(--wine);color:#f7e9dc;width:min(560px,100% - 40px);padding:clamp(32px,4vw,60px);margin:-170px 0 0 auto;margin-right:clamp(20px,6vw,100px);position:relative}
 .room h2{color:#fff;font-size:clamp(32px,3.2vw,46px);margin-bottom:18px}
 
@@ -55,12 +55,12 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 .book h2{color:#fff}.book p{margin-top:20px;max-width:30em}
 footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}footer .cols>p{margin:0}
 
-@media(min-width:961px) and (max-width:1240px){.split#name>img{height:100%;object-position:32% 50%}.split#name .txt{padding-inline:44px}.word div{grid-template-columns:5.6em 1fr}}
+@media(min-width:961px) and (max-width:1240px){.split#name img{height:100%;object-position:32% 50%}.split#name .txt{padding-inline:44px}.word div{grid-template-columns:5.6em 1fr}}
 @media(max-width:960px){
- .split{grid-template-columns:1fr 1.15fr}.split>img{height:100%;min-height:520px}
+ .split{grid-template-columns:1fr 1.15fr}.split img{height:100%;min-height:520px}
  .split .txt{padding:52px 32px}
  /* The brass name on the wall needs the full width, so this photo goes on top. */
- .split#name{grid-template-columns:1fr}.split#name>img{height:58vw;min-height:0;object-position:50% 40%}.split#name .txt{max-width:none;padding-block:48px 64px}
+ .split#name{grid-template-columns:1fr}.split#name img{height:58vw;min-height:0;object-position:50% 40%}.split#name .txt{max-width:none;padding-block:48px 64px}
  .word{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.word div{display:block}
  .cards{gap:12px}.cards h3{padding:0 12px 22px}
  .menu .grid{grid-template-columns:1fr 1.5fr;gap:40px}.lists{grid-template-columns:1fr;gap:44px}
@@ -69,18 +69,18 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
 }
 /* Upright screens: the text sits below the lanterns, on the dark part of the table. */
 @media(max-width:700px),(max-width:1100px) and (orientation:portrait){
- .hero{align-items:flex-end}.hero>img{object-position:76% 50%}.hero::after{background:linear-gradient(rgba(13,8,6,.6),transparent 25%,rgba(13,8,6,.3) 45%,rgba(13,8,6,.94) 76%)}
+ .hero{align-items:flex-end}.hero img{object-position:76% 50%}.hero::after{background:linear-gradient(rgba(13,8,6,.6),transparent 25%,rgba(13,8,6,.3) 45%,rgba(13,8,6,.94) 76%)}
  .hero .in{padding-bottom:92px}
  .hero h1{font-size:clamp(68px,20vw,170px)}
 }
 @media(max-width:700px){
  .hero .btn{flex:1 1 auto}
- .split,.split.flip,.menu .grid,.book .wrap{grid-template-columns:1fr}.split.flip>img{order:0}.split.flip .txt{justify-self:start}
- .split>img{height:84vw;min-height:0}.split .txt,.split#name .txt{padding:44px 20px 60px}.word{display:block}.room+.split{padding-top:56px}
+ .split,.split.flip,.menu .grid,.book .wrap{grid-template-columns:1fr}.split.flip img{order:0}.split.flip .txt{justify-self:start}
+ .split img{height:84vw;min-height:0}.split .txt,.split#name .txt{padding:44px 20px 60px}.word{display:block}.room+.split{padding-top:56px}
  .explore p{margin-bottom:36px}
  .cards{grid-template-columns:1fr}.cards a{aspect-ratio:1/1.02}.cards h3{font-size:30px;padding-bottom:26px}
  .side{position:static}.side img{aspect-ratio:4/3;margin-top:24px}
- .room>img{height:92vw}.room .card{margin:-72px 20px 0;padding:32px 26px}
+ .room img{height:92vw}.room .card{margin:-72px 20px 0;padding:32px 26px}
  .ideas .list{grid-template-columns:1fr;margin-top:32px}.ideas article,.ideas article+article{padding:26px 0;border-left:0;border-bottom:1px solid #ece3d4}
 }
 @media(max-height:560px) and (orientation:landscape){
@@ -88,6 +88,6 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
 }
 @media(min-width:2000px){
  .hero h1{font-size:min(11.4vw,300px)}.hero p{font-size:25px}h2{font-size:76px}.room h2{font-size:60px}
- .split>img{height:1080px}.split .txt{max-width:960px}.word dt,.lists h3{font-size:34px}.lists dd{font-size:18.5px}.ideas h3{font-size:36px}.cards h3{font-size:44px}
- .room>img{height:1200px}.room .card{width:720px}
+ .split img{height:1080px}.split .txt{max-width:960px}.word dt,.lists h3{font-size:34px}.lists dd{font-size:18.5px}.ideas h3{font-size:36px}.cards h3{font-size:44px}
+ .room img{height:1200px}.room .card{width:720px}
 }

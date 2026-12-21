@@ -4,6 +4,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:71px;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);font-size:17px;line-height:1.7;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 img{display:block;width:100%;height:100%;object-fit:cover}
+picture{display:contents}source{display:none}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
 p{text-wrap:pretty}

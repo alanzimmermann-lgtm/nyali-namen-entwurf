@@ -9,7 +9,7 @@ h3{font-size:clamp(27px,2.4vw,35px);line-height:1.15}
 .head .mark{opacity:0;transition:opacity .35s}.head.solid .mark,.head.open .mark,.head .mark:focus-visible{opacity:1}
 
 .hero{position:relative;height:100svh;min-height:460px;color:#fff;text-align:center;overflow:hidden;background:#40606a;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:92px 20px 14vh}
-.hero>img{position:absolute;inset:0;object-position:60% 60%;animation:drift 2.6s cubic-bezier(.2,.7,.2,1) both}
+.hero img{position:absolute;inset:0;object-position:60% 60%;animation:drift 2.6s cubic-bezier(.2,.7,.2,1) both}
 @keyframes drift{from{transform:scale(1.07)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(9,42,50,.62),rgba(9,42,50,.42) 60%,rgba(9,42,50,.06) 82%)}
 .hero h1{position:relative;z-index:1;font-size:clamp(58px,13.6vw,236px);line-height:.9;letter-spacing:.015em;text-transform:uppercase}
@@ -65,7 +65,7 @@ footer{background:var(--deep);color:#d5e0dc}footer .cols p{margin-top:14px}foote
  .book>div{padding:52px 32px}.book img{object-position:80% 50%}
 }
 @media(max-width:700px){
- .hero h1{font-size:25vw;line-height:.86}.hero>img{object-position:77% 50%}
+ .hero h1{font-size:25vw;line-height:.86}.hero img{object-position:77% 50%}
  .name{display:block}.name .big{margin:0 -20px;aspect-ratio:3/2.2}.name .say{margin:0;padding:36px 0 0}
  .hours{grid-template-columns:1fr;gap:44px;margin-top:36px}.hours article:nth-child(n){margin-top:0}.hours article:nth-child(2){margin-left:16%}.hours article:nth-child(3){margin-right:10%}.hours h3{margin-top:18px}
  .plate{height:118vw;min-height:0}.plate img{object-position:42% 50%}.plate h2{font-size:min(8.6vw,38px)}
