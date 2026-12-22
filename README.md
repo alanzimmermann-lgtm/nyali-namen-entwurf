@@ -4,7 +4,7 @@ Drei Test-Webseiten für ein türkisch-kurdisches Restaurant in Nyali, Mombasa.
 
 - `dilanbul/`: warm und gesellig, Granatapfelrot und Gold
 - `dilan-wave/`: hell und am Meer, Petrol und Sand
-- `bosfire/`: hell und sonnig, Terrakotta und Sand, Feuervideo im Kopfbild, Logo als SVG, eigene Abschnitte für Geschirr und Team-Kleidung
+- `bosfire/`: hell und sonnig, Terrakotta und Sand, Feuervideo im Kopfbild, Logo als SVG, Team und Geschirr in Szenen
 - `shared/`: gemeinsame Schriften, Kopfzeile, Formular und Fußzeile
 - `index.html`: Übersicht mit allen drei Entwürfen
 

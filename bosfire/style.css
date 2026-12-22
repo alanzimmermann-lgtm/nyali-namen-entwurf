@@ -52,24 +52,20 @@ h2{font-size:clamp(42px,5.6vw,88px);line-height:1;letter-spacing:-.015em;color:v
 .heat h3{font-size:clamp(28px,2.7vw,40px);line-height:1.1}.heat li p{color:var(--mute);line-height:1.55}
 .heat .note{margin-top:26px}
 
-.table{padding-block:var(--gap)}
-.table .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 60px;align-items:end;margin-bottom:36px}
-.table .wrap p{max-width:30em}
-.table .large{display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px}
-.table .large img{height:clamp(340px,36vw,640px)}
-.pieces{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:6px}
-.pieces img{height:auto;aspect-ratio:1}
-.pieces figcaption{padding:14px 12px 0}.pieces h3{font-size:25px;line-height:1.1;color:var(--clay);margin-bottom:5px}.pieces p{font-size:15px;line-height:1.45;color:var(--mute)}
-.pieces figure:first-child figcaption{padding-left:clamp(12px,2vw,24px)}
+.crew{padding-bottom:var(--gap)}
+.crew .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 60px;align-items:end;margin-bottom:36px}
+.crew h2,.feast h2{font-size:clamp(38px,4.6vw,70px)}.crew p{max-width:32em}
+.pair{display:grid;grid-template-columns:1.62fr 1fr;gap:6px}
+.pair img{height:clamp(420px,44vw,740px);object-position:62% 50%}.pair picture:last-child img{object-position:57% 50%}
 
-.crew{background:var(--sand)}
-.crew .intro{display:grid;grid-template-columns:1fr 1fr;align-items:center}
-.crew .intro>div{padding:var(--gap) clamp(24px,4.4vw,72px) var(--gap) clamp(24px,calc((100vw - 1240px)/2),400px)}
-.crew .intro p{margin-top:20px;max-width:32em}.crew h2{font-size:clamp(38px,4.6vw,70px)}
-.crew .intro img{height:clamp(320px,32vw,520px)}
-.faces{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,28px);padding:clamp(20px,3vw,48px) clamp(20px,3vw,48px) var(--gap)}
-.faces img{height:auto;aspect-ratio:4/5}
-.faces h3{font-size:clamp(27px,2.2vw,34px);line-height:1.1;color:var(--clay);margin:18px 0 6px}.faces p{font-size:16px;line-height:1.5;color:var(--mute)}
+.feast{display:grid;grid-template-columns:1fr 1.6fr;align-items:center}
+.feast img{height:clamp(420px,42vw,700px)}
+.feast>div{padding:48px clamp(24px,4.4vw,72px) 48px clamp(24px,calc((100vw - 1240px)/2),400px)}.feast p{margin-top:22px}
+
+.sweet{position:relative}
+.sweet img{height:clamp(480px,50vw,820px);object-position:50% 46%}
+.sweet>div{position:absolute;top:clamp(36px,5vw,84px);right:clamp(24px,calc((100vw - 1240px)/2),400px);width:min(42%,440px)}
+.sweet p{margin-top:16px}
 
 .name{display:grid;grid-template-columns:1fr 1.5fr;align-items:center;background:var(--clay);color:#fff3e4}
 .name picture img{height:clamp(420px,44vw,740px)}.name .flame{width:44px;height:62px;margin-bottom:20px}
@@ -92,9 +88,8 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .weave{grid-template-columns:1fr 1fr}.weave img{height:100%;min-height:64vw}.weave>div{padding:36px 28px}
  .adana{grid-template-columns:1.25fr 1fr}.adana img{height:64vw}.adana>div{padding:32px 28px}
  .rail{grid-template-columns:1fr 1fr;row-gap:36px;padding-inline:24px}.rail img{aspect-ratio:1/1.05}
- .table .large{grid-template-columns:1fr 1fr}.table .large figure:first-child{grid-column:1/-1}.table .large img{height:58vw}
- .pieces{grid-template-columns:repeat(3,1fr);row-gap:28px}.pieces figure:nth-child(4) figcaption{padding-left:clamp(12px,2vw,24px)}
- .faces{grid-template-columns:1fr 1fr;row-gap:32px;padding-inline:24px}.crew .intro img{height:100%;min-height:44vw}
+ .sweet img{height:66vw}.sweet>div{top:28px;width:46%}
+ .pair img{height:62vw}.feast{grid-template-columns:1fr 1.25fr}.feast img{height:64vw}.feast>div{padding:32px 28px 32px 24px}
  .heat li{grid-template-columns:130px 1fr 1.5fr;gap:8px 24px}
  .name{grid-template-columns:1fr 1.15fr}.name picture img{height:100%;min-height:60vw;object-position:32% 50%}.name .txt{padding:44px 28px 44px 24px}
 }
@@ -105,15 +100,14 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .hero::after{background:linear-gradient(rgba(96,38,14,.66),rgba(96,38,14,.38) 38%,transparent 56%)}
 }
 @media(max-width:700px){
- .table .wrap,.crew .intro,.adana,.weave,.name,.book .wrap,.ideas .wrap{grid-template-columns:1fr}
+ .crew .wrap,.feast,.adana,.weave,.name,.book .wrap,.ideas .wrap{grid-template-columns:1fr}
  .shore{display:block;padding-bottom:var(--gap)}.shore .a{height:88vw}.shore .b{margin:-15vw 0 0 34%;border-width:10px 0 0 10px;position:relative}.shore .say{padding:32px 20px 0}
  .weave img{height:84vw;min-height:0}.weave>div{padding:36px 20px 48px}
  .adana img{height:84vw}.adana>div{padding:32px 20px 40px}
  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px var(--gap);gap:14px;scroll-padding:20px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}.rail figure{flex:0 0 min(74vw,330px);scroll-snap-align:start}.rail img{aspect-ratio:4/5}
- .table .wrap{margin-bottom:28px}.table .large img{height:66vw}.table .large figure:not(:first-child) img{height:62vw}
- .pieces{grid-template-columns:1fr 1fr}.pieces figcaption,.pieces figure:nth-child(n) figcaption{padding:12px 8px 0 20px}
- .crew .intro>div{padding:var(--gap) 20px 28px}.crew .intro img{height:64vw;min-height:0}
- .faces{padding:20px 20px var(--gap);gap:28px 14px}.faces h3{font-size:25px;margin-top:14px}.faces p{font-size:15px}
+ .crew .wrap{margin-bottom:28px}.pair{grid-template-columns:1fr}.pair img{height:84vw}.pair picture:last-child img{height:104vw}
+ .feast img{order:-1;height:84vw;object-position:56% 50%}.feast>div{padding:32px 20px 44px}
+ .sweet{display:flex;flex-direction:column}.sweet img{height:88vw;object-position:30% 50%}.sweet>div{position:static;width:auto;padding:32px 20px 44px}
  .heat h2{margin-bottom:28px}
  .heat li{grid-template-columns:96px 1fr;gap:6px 16px;align-items:baseline;padding:20px 0}.heat li p{grid-column:2}
  .name picture{order:-1}.name picture img{grid-row:1;height:76vw;min-height:0}.name .txt{padding:40px 20px 56px}
@@ -123,7 +117,7 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .draft{right:72px}
 }
 @media(min-width:2000px){
- .hero h1 img{width:1180px}.hero p{font-size:28px}.mark img{height:78px}.head.solid .mark img{height:62px}.crew h2{font-size:92px}.pieces h3,.faces h3{font-size:38px}.pieces p,.faces p{font-size:19px}.table .large img{height:900px}h2{font-size:112px}.lead p{font-size:104px}.shore h2,.adana h2,.weave h2{font-size:92px}.weave dt{font-size:36px}.weave img{height:1000px}.name h2{font-size:92px}
+ .hero h1 img{width:1180px}.hero p{font-size:28px}.mark img{height:78px}.head.solid .mark img{height:62px}.crew h2,.feast h2{font-size:92px}.pair img{height:1000px}.feast img{height:940px}.feast>div{padding-left:calc((100vw - 1640px)/2)}.sweet img{height:1160px}.sweet>div{right:calc((100vw - 1640px)/2);width:560px}h2{font-size:112px}.lead p{font-size:104px}.shore h2,.adana h2,.weave h2{font-size:92px}.weave dt{font-size:36px}.weave img{height:1000px}.name h2{font-size:92px}
  .shore .a{height:1240px}.adana img{height:940px}.rail h3{font-size:44px}.rail p{font-size:20px}.heat span{font-size:88px}.heat h3{font-size:52px}.ideas h3{font-size:46px}.name b{font-size:36px}.name picture img{height:980px}
  .name .txt{padding-left:calc((100vw - 1640px)/2)}
 }
