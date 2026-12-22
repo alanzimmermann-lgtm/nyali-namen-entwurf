@@ -8,7 +8,7 @@ if (!calm) {
   const hero = video.parentElement;
   const pick = () => {
     const name = hero.clientWidth / hero.clientHeight < .69 ? 'fire-phone' : 'fire';
-    const src = `img/${name}.${video.canPlayType('video/mp4; codecs="avc1.64001f"') ? 'mp4' : 'webm'}`;
+    const src = `img/${name}.${video.canPlayType('video/mp4; codecs="avc1.64001f"') ? 'mp4' : 'webm'}?v=2`;
     if (video.getAttribute('src') === src) return;
     video.src = src;
     if (!stopped) video.play().catch(() => {});
