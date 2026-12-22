@@ -25,7 +25,7 @@ if (!calm) {
 
   pause.addEventListener('click', () => {
     stopped = !stopped;
-    stopped ? video.pause() : video.play();
+    stopped ? video.pause() : video.play().catch(() => {});
     pause.classList.toggle('stopped', stopped);
     pause.setAttribute('aria-label', stopped ? 'Start the fire' : 'Pause the fire');
   });

@@ -9,7 +9,7 @@ h2{font-size:clamp(42px,5.6vw,88px);line-height:1;letter-spacing:-.015em;color:v
 .hero picture img,.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%}
 .hero>video{opacity:0;transition:opacity .8s}.hero>video.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(74,27,10,.55),transparent 22%),linear-gradient(90deg,rgba(84,32,12,.56),rgba(84,32,12,.3) 34%,transparent 54%)}
-.hero .in{position:relative;z-index:1;padding:100px clamp(20px,6vw,100px) 60px}
+.hero .in{position:relative;z-index:2;padding:100px clamp(20px,6vw,100px) 60px}
 .hero h1 img{width:clamp(280px,46vw,820px);height:auto;filter:drop-shadow(0 2px 18px rgba(74,27,10,.35))}
 .hero p{font-size:clamp(18px,1.5vw,22px);margin:30px 0 34px;text-shadow:0 1px 14px rgba(74,27,10,.55)}
 .hero .btn{margin:0 12px 12px 0}
@@ -51,6 +51,22 @@ h2{font-size:clamp(42px,5.6vw,88px);line-height:1;letter-spacing:-.015em;color:v
 .heat li:nth-child(2) span{color:#c43d10}.heat li:nth-child(3) span{color:#c95317}.heat li:nth-child(4) span{color:#b9621d}.heat li:nth-child(5) span{color:#a06a2c}.heat li:nth-child(6) span{color:#1f7f86}.heat li:nth-child(7) span{color:#2069a0}
 .heat h3{font-size:clamp(28px,2.7vw,40px);line-height:1.1}.heat li p{color:var(--mute);line-height:1.55}
 .heat .note{margin-top:26px}
+
+/* embers.js: sparks over the photos, a fuse beside the menu, a flicker in the words "real fire" */
+.pair,.adana,.name{position:relative}
+.embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}.hero .embers,.pair .embers{mix-blend-mode:normal}
+.heat ol{position:relative}
+.heat .fuse{display:block;position:absolute;left:-26px;top:0;bottom:0;width:3px;padding:0;border:0;background:var(--rule);border-radius:3px;pointer-events:none}
+.fuse i{position:absolute;inset:0;border-radius:3px;background:linear-gradient(#b3260c,#c95317 32%,#b9621d 48%,#a06a2c 62%,#1f7f86 80%,#2069a0);clip-path:inset(0 0 calc(100% - var(--y)) 0 round 3px)}
+.fuse b{position:absolute;left:50%;top:0;width:15px;height:15px;margin:-7px 0 0 -7.5px;border-radius:50%;transform:translateY(var(--y));background:radial-gradient(#fff6dc 18%,var(--c) 62%);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent),0 0 22px 6px color-mix(in srgb,var(--c) 45%,transparent);transition:box-shadow .5s}
+.alive .fuse b{animation:ember 1.5s ease-in-out infinite alternate}
+.burning li span{transition:color .7s,text-shadow .7s}
+.burning li:not(.lit) span{color:#8d7667}
+.burning li.lit span{text-shadow:0 0 26px color-mix(in srgb,currentColor 38%,transparent)}
+.alive .lead em{background:linear-gradient(100deg,#a8472a,#c9501c 18%,#e0801f 32%,#a8472a 50%,#c9501c 68%,#e0801f 82%,#a8472a) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flicker 7s linear infinite}
+.still .lead em,.still .fuse b{animation-play-state:paused}
+@keyframes flicker{to{background-position:-200% 0}}
+@keyframes ember{from{opacity:.86}to{opacity:1;filter:brightness(1.12)}}
 
 .crew{padding-bottom:var(--gap)}
 .crew .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 60px;align-items:end;margin-bottom:36px}
@@ -108,7 +124,7 @@ footer{background:var(--deep);color:#f7dfc8}footer .cols p{margin-top:14px}foote
  .crew .wrap{margin-bottom:28px}.pair{grid-template-columns:1fr}.pair img{height:84vw}.pair picture:last-child img{height:104vw}
  .feast img{order:-1;height:84vw;object-position:56% 50%}.feast>div{padding:32px 20px 44px}
  .sweet{display:flex;flex-direction:column}.sweet img{height:88vw;object-position:30% 50%}.sweet>div{position:static;width:auto;padding:32px 20px 44px}
- .heat h2{margin-bottom:28px}
+ .heat h2{margin-bottom:28px}.heat .fuse{left:-12px;width:2px}.fuse b{width:12px;height:12px;margin:-6px 0 0 -6px}
  .heat li{grid-template-columns:96px 1fr;gap:6px 16px;align-items:baseline;padding:20px 0}.heat li p{grid-column:2}
  .name picture{order:-1}.name picture img{grid-row:1;height:76vw;min-height:0}.name .txt{padding:40px 20px 56px}
 }
