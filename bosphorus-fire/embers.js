@@ -9,6 +9,7 @@
     {box: '.hero', img: '.hero picture img', x: [.42, .95], y: [.52, .66], rate: 40, max: 120, rise: 150, glow: 0, hot: .12}, // daylight behind: deeper orange
     {box: '.pair', img: '.pair img', x: [.41, .5], y: [.8, .86], rate: 20, max: 50, rise: 105, glow: .1, hot: .12},
     {box: '.adana', img: '.adana img', x: [.08, .94], y: [.66, .98], rate: 52, max: 130, rise: 150, glow: .5, hot: .35},
+    {box: '.night', img: '.night img', x: [.41, .5], y: [.62, .74], rate: 44, max: 110, rise: 190, glow: .3, hot: .4},
     {box: '.name', img: '.name picture img', x: [.19, .28], y: [.7, .74], rate: 28, max: 70, rise: 140, glow: .22, hot: .35}
   ];
   const rand = (a, b) => a + Math.random() * (b - a);
