@@ -42,7 +42,7 @@ h2{font-size:clamp(34px,4vw,58px);line-height:1.08;letter-spacing:-.01em;color:v
 
 .room{position:relative;background:var(--cream)}
 .room img{height:clamp(460px,60vw,900px)}
-.room .card{background:var(--wine);color:#f7e9dc;width:min(560px,100% - 40px);padding:clamp(32px,4vw,60px);margin:-170px 0 0 auto;margin-right:clamp(20px,6vw,100px);position:relative}
+.room .card{background:var(--wine);color:#f7e9dc;width:min(560px,100% - 40px);padding:clamp(32px,4vw,60px);margin:-120px 0 0 auto;margin-right:clamp(20px,6vw,100px);position:relative}
 .room h2{color:#fff;font-size:clamp(32px,3.2vw,46px);margin-bottom:18px}
 
 .room+.split{background:var(--cream);padding-top:var(--gap)}
@@ -59,6 +59,7 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
 
 @media(min-width:961px) and (max-width:1240px){.split#name img{height:100%;object-position:32% 50%}.split#name .txt{padding-inline:44px}.word div{grid-template-columns:5.6em 1fr}}
 @media(max-width:960px){
+ .room .card{margin-top:-64px}
  .split{grid-template-columns:1fr 1.15fr}.split img{height:100%;min-height:520px}
  .split .txt{padding:52px 32px}
  /* The brass name on the wall needs the full width, so this photo goes on top. */
@@ -83,7 +84,7 @@ footer{background:var(--deep);color:#ecd9cc}footer .cols p{margin-top:14px}foote
  .cards{grid-template-columns:1fr}.cards a{aspect-ratio:1/1.02}.cards h3{font-size:30px;padding-bottom:26px}
  .side{position:static}.side img{aspect-ratio:4/3;margin-top:24px}
  .ideas img{height:88vw;object-position:58% 50%}
- .room img{height:92vw}.room .card{margin:-72px 20px 0;padding:32px 26px}
+ .room img{height:92vw}.room .card{margin:-40px 20px 0;padding:32px 26px}
  .ideas .list{grid-template-columns:1fr;margin-top:32px}.ideas article,.ideas article+article{padding:26px 0;border-left:0;border-bottom:1px solid #ece3d4}
 }
 @media(max-height:560px) and (orientation:landscape){
