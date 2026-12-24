@@ -45,10 +45,12 @@ h3{font-size:clamp(27px,2.4vw,35px);line-height:1.15}
 .place .say{grid-column:12/22;grid-row:2;align-self:center}
 
 .ideas{padding-bottom:var(--gap)}
+.ideas .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,5vw,80px);align-items:center}
+.ideas img{height:100%;min-height:clamp(440px,46vw,680px);object-position:57% 50%}
 .ideas h2{margin-bottom:28px}
-.ideas article{display:grid;grid-template-columns:1fr 1.2fr;gap:12px 40px;align-items:baseline;border-top:1px solid #c9b68f;padding:26px 0}
+.ideas article{border-top:1px solid #c9b68f;padding:26px 0}
 .ideas article:last-child{border-bottom:1px solid #c9b68f}
-.ideas h3{font-size:clamp(28px,3vw,42px)}
+.ideas h3{font-size:clamp(28px,3vw,42px);margin-bottom:10px}
 
 .book{display:grid;grid-template-columns:1fr 1fr;background:var(--sand)}
 .book img{height:100%;min-height:640px;max-height:900px;object-position:92% 50%}
@@ -71,7 +73,7 @@ footer{background:var(--deep);color:#d5e0dc}footer .cols p{margin-top:14px}foote
  .plate{height:118vw;min-height:0}.plate img{object-position:42% 50%}.plate h2{font-size:min(8.6vw,38px)}
  .lists{grid-template-columns:1fr;gap:36px;margin-top:28px}.lists dd{font-size:17px}
  .place{display:block}.place .b{margin:0 20px;aspect-ratio:1}.place .say{padding:32px 20px}
- .ideas h2{margin-bottom:28px}.ideas article{grid-template-columns:1fr;padding:26px 0}
+ .ideas .wrap{grid-template-columns:1fr}.ideas img{height:104vw;min-height:0}
  .book{grid-template-columns:1fr}.book img{height:80vw;min-height:0}.book>div{padding:40px 20px 48px}
 }
 @media(max-height:560px) and (orientation:landscape){
